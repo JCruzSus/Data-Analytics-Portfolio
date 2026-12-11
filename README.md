@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-End-to-end portfolio case studies demonstrating SQL, Python, data visualization, and machine learning.
+End-to-end portfolio case studies demonstrating SQL, Python, data visualization, business analytics, and machine learning.
 
 **Author:** Jonathan Cruz-Sustaita  
 **Career focus:** Entry-level Data Analyst / Business Analyst
@@ -10,26 +10,23 @@ End-to-end portfolio case studies demonstrating SQL, Python, data visualization,
 | Project | Business question | Tools |
 |---|---|---|
 | [01 — IT Asset & Repair Operations](projects/01_it_asset_management/README.md) | How can a repair operation monitor intake, turnaround, cost, and technician workload? | SQL, SQLite, Python, Pandas, Matplotlib |
-| [02 — Retail Business Performance](projects/02_retail_business_dashboard/README.md) | Which regions, products, and segments drive sales and profit? | Python, Pandas, Plotly, Streamlit, Matplotlib |
-| [03 — Employee Attrition Analysis & Prediction](projects/03_employee_attrition/README.md) | What patterns are associated with attrition, and how do classifiers perform? | Python, Pandas, scikit-learn, Matplotlib |
+| [02 — Retail Business Performance](projects/02_retail_business_dashboard/README.md) | Which regions, products, and customer segments drive sales and profit? | Python, Pandas, Plotly, Streamlit, Matplotlib |
+| [03 — Employee Attrition Analysis & Prediction](projects/03_employee_attrition/README.md) | What patterns are associated with attrition, and how do classifiers perform? | Python, Pandas, scikit-learn |
+| [04 — Austin Housing Price Analysis](projects/04_austin_housing_analysis/README.md) | How do property characteristics and location relate to home prices, and how well can regression models predict them? | Python, Pandas, NumPy, Matplotlib, scikit-learn |
 
 ## Reproduce
-Use Python 3.10+ and install `requirements.txt`. Each project includes a seeded data generator, analysis script, outputs, visualizations, notebook, and project-specific README. IT repair, retail, and employee datasets are synthetic demonstrations, not employer data.
+Use Python 3.10+ and install the root `requirements.txt`. The first three projects use seeded synthetic datasets for reproducible demonstrations. The Austin housing project uses the original property dataset, downloaded from the prior [austin_housing_analysis repository](https://github.com/JCruzSus/austin_housing_analysis) with its project-specific downloader.
 
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Run each project's script as described in its README. The retail interactive app requires Streamlit.
+Each project includes documentation and the relevant source code or notebook. The retail project also includes a Streamlit dashboard.
 
 ## Skills demonstrated
 - Relational data modeling, SQL joins, aggregations, views, and constraints
-- KPI design, exploratory analysis, and data storytelling
-- Reproducible Python pipelines and visualizations
-- Classification pipelines, leakage-aware preprocessing, imbalanced-class metrics, and permutation importance
+- Data cleaning, exploratory analysis, and feature engineering
+- KPI design, business reporting, and data storytelling
+- Regression, classification pipelines, and model evaluation
+- Reproducible Python analysis and visualizations
 
-## Caveat
-Results are generated-data demonstrations, not measured business outcomes. The attrition model is educational only and must not be used for employment decisions.
+## Data and responsible-use notes
+- IT repair, retail, and employee datasets are synthetic demonstrations, not real company or employee records.
+- Austin housing results are the reported results from the original project notebook and dataset; they are observational and predictive, not causal or current property valuations.
+- The attrition model is educational only and must not be used for employment decisions.
