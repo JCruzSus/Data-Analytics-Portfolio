@@ -26,17 +26,17 @@ Python, Pandas, NumPy, Matplotlib, scikit-learn, Jupyter Notebook.
 
 ## Visualizations
 
-![Price versus living area](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/price_by_living_area.png)
+![Price versus living area](visualizations/price_by_living_area.svg)
 
-![Price by bedrooms](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/price_by_bedrooms.png)
+![Price by bedrooms](visualizations/price_by_bedrooms.svg)
 
-![Price by ZIP code](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/price_by_zipcode.png)
+![Price by ZIP code](visualizations/price_by_zipcode.svg)
 
-![Model comparison](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/model_comparison.png)
+![Model comparison](visualizations/model_comparison.svg)
 
-![Actual versus predicted prices](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/actual_vs_predicted.png)
+![Actual versus predicted prices](visualizations/actual_vs_predicted.svg)
 
-![Residual diagnostics](https://raw.githubusercontent.com/JCruzSus/austin_housing_analysis/main/austin-housing-analysis/visualizations/residuals.png)
+![Residual diagnostics](visualizations/residuals.svg)
 
 ## Reproduce locally
 
