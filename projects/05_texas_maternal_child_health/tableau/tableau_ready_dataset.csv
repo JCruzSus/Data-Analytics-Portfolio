@@ -1,0 +1,351 @@
+year,indicator_code,indicator_name,population_group,value,unit,source_table,provisional_flag
+2012,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",24.4,"births per 1,000 females ages 15–19",B-1,false
+2013,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",23.9,"births per 1,000 females ages 15–19",B-1,false
+2014,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",21.8,"births per 1,000 females ages 15–19",B-1,false
+2015,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",20.5,"births per 1,000 females ages 15–19",B-1,false
+2016,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",17.6,"births per 1,000 females ages 15–19",B-1,false
+2017,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",15.7,"births per 1,000 females ages 15–19",B-1,false
+2018,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",13.7,"births per 1,000 females ages 15–19",B-1,false
+2019,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",13.5,"births per 1,000 females ages 15–19",B-1,false
+2020,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",12.4,"births per 1,000 females ages 15–19",B-1,false
+2021,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic White",11.5,"births per 1,000 females ages 15–19",B-1,true
+2012,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",43,"births per 1,000 females ages 15–19",B-1,false
+2013,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",39.9,"births per 1,000 females ages 15–19",B-1,false
+2014,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",36.9,"births per 1,000 females ages 15–19",B-1,false
+2015,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",33.1,"births per 1,000 females ages 15–19",B-1,false
+2016,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",29.5,"births per 1,000 females ages 15–19",B-1,false
+2017,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",27.4,"births per 1,000 females ages 15–19",B-1,false
+2018,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",26.3,"births per 1,000 females ages 15–19",B-1,false
+2019,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",24.9,"births per 1,000 females ages 15–19",B-1,false
+2020,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",23.6,"births per 1,000 females ages 15–19",B-1,false
+2021,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Black",22.3,"births per 1,000 females ages 15–19",B-1,true
+2012,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",59.9,"births per 1,000 females ages 15–19",B-1,false
+2013,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",54.3,"births per 1,000 females ages 15–19",B-1,false
+2014,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",49.4,"births per 1,000 females ages 15–19",B-1,false
+2015,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",44.3,"births per 1,000 females ages 15–19",B-1,false
+2016,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",39.4,"births per 1,000 females ages 15–19",B-1,false
+2017,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",37.6,"births per 1,000 females ages 15–19",B-1,false
+2018,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",34.4,"births per 1,000 females ages 15–19",B-1,false
+2019,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",32.9,"births per 1,000 females ages 15–19",B-1,false
+2020,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",30.5,"births per 1,000 females ages 15–19",B-1,false
+2021,teen_birth_rate,"Teen birth rate (ages 15–19)","Hispanic",27.9,"births per 1,000 females ages 15–19",B-1,true
+2012,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",14.9,"births per 1,000 females ages 15–19",B-1,false
+2013,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",15,"births per 1,000 females ages 15–19",B-1,false
+2014,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",13.4,"births per 1,000 females ages 15–19",B-1,false
+2015,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",12,"births per 1,000 females ages 15–19",B-1,false
+2016,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",10.9,"births per 1,000 females ages 15–19",B-1,false
+2017,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",9.9,"births per 1,000 females ages 15–19",B-1,false
+2018,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",8.8,"births per 1,000 females ages 15–19",B-1,false
+2019,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",8.8,"births per 1,000 females ages 15–19",B-1,false
+2020,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",7.4,"births per 1,000 females ages 15–19",B-1,false
+2021,teen_birth_rate,"Teen birth rate (ages 15–19)","Non-Hispanic Other",7.1,"births per 1,000 females ages 15–19",B-1,true
+2012,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",42.3,"births per 1,000 females ages 15–19",B-1,false
+2013,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",39.7,"births per 1,000 females ages 15–19",B-1,false
+2014,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",36.3,"births per 1,000 females ages 15–19",B-1,false
+2015,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",33,"births per 1,000 females ages 15–19",B-1,false
+2016,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",29.3,"births per 1,000 females ages 15–19",B-1,false
+2017,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",27.1,"births per 1,000 females ages 15–19",B-1,false
+2018,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",24.8,"births per 1,000 females ages 15–19",B-1,false
+2019,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",23.8,"births per 1,000 females ages 15–19",B-1,false
+2020,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",22.2,"births per 1,000 females ages 15–19",B-1,false
+2021,teen_birth_rate,"Teen birth rate (ages 15–19)","Texas",20.4,"births per 1,000 females ages 15–19",B-1,true
+2012,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",5.3,"deaths per 1,000 live births",B-2,false
+2013,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",5,"deaths per 1,000 live births",B-2,false
+2014,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.9,"deaths per 1,000 live births",B-2,false
+2015,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.9,"deaths per 1,000 live births",B-2,false
+2016,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",5,"deaths per 1,000 live births",B-2,false
+2017,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.8,"deaths per 1,000 live births",B-2,false
+2018,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.6,"deaths per 1,000 live births",B-2,false
+2019,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.6,"deaths per 1,000 live births",B-2,false
+2020,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.7,"deaths per 1,000 live births",B-2,false
+2021,infant_mortality_rate,"Infant mortality rate","Non-Hispanic White",4.5,"deaths per 1,000 live births",B-2,true
+2012,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",11.6,"deaths per 1,000 live births",B-2,false
+2013,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",11.9,"deaths per 1,000 live births",B-2,false
+2014,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",11.1,"deaths per 1,000 live births",B-2,false
+2015,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",10.9,"deaths per 1,000 live births",B-2,false
+2016,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",11.1,"deaths per 1,000 live births",B-2,false
+2017,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",11,"deaths per 1,000 live births",B-2,false
+2018,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",10.9,"deaths per 1,000 live births",B-2,false
+2019,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",10.7,"deaths per 1,000 live births",B-2,false
+2020,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",10.4,"deaths per 1,000 live births",B-2,false
+2021,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Black",9.4,"deaths per 1,000 live births",B-2,true
+2012,infant_mortality_rate,"Infant mortality rate","Hispanic",5.2,"deaths per 1,000 live births",B-2,false
+2013,infant_mortality_rate,"Infant mortality rate","Hispanic",5.2,"deaths per 1,000 live births",B-2,false
+2014,infant_mortality_rate,"Infant mortality rate","Hispanic",5.4,"deaths per 1,000 live births",B-2,false
+2015,infant_mortality_rate,"Infant mortality rate","Hispanic",5.2,"deaths per 1,000 live births",B-2,false
+2016,infant_mortality_rate,"Infant mortality rate","Hispanic",5.2,"deaths per 1,000 live births",B-2,false
+2017,infant_mortality_rate,"Infant mortality rate","Hispanic",5.4,"deaths per 1,000 live births",B-2,false
+2018,infant_mortality_rate,"Infant mortality rate","Hispanic",5,"deaths per 1,000 live births",B-2,false
+2019,infant_mortality_rate,"Infant mortality rate","Hispanic",5.1,"deaths per 1,000 live births",B-2,false
+2020,infant_mortality_rate,"Infant mortality rate","Hispanic",4.8,"deaths per 1,000 live births",B-2,false
+2021,infant_mortality_rate,"Infant mortality rate","Hispanic",4.9,"deaths per 1,000 live births",B-2,true
+2012,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.4,"deaths per 1,000 live births",B-2,false
+2013,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",4,"deaths per 1,000 live births",B-2,false
+2014,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",4.2,"deaths per 1,000 live births",B-2,false
+2015,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.4,"deaths per 1,000 live births",B-2,false
+2016,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.9,"deaths per 1,000 live births",B-2,false
+2017,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.9,"deaths per 1,000 live births",B-2,false
+2018,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",4,"deaths per 1,000 live births",B-2,false
+2019,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.6,"deaths per 1,000 live births",B-2,false
+2020,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.4,"deaths per 1,000 live births",B-2,false
+2021,infant_mortality_rate,"Infant mortality rate","Non-Hispanic Other",3.4,"deaths per 1,000 live births",B-2,true
+2012,infant_mortality_rate,"Infant mortality rate","Texas",5.8,"deaths per 1,000 live births",B-2,false
+2013,infant_mortality_rate,"Infant mortality rate","Texas",5.8,"deaths per 1,000 live births",B-2,false
+2014,infant_mortality_rate,"Infant mortality rate","Texas",5.8,"deaths per 1,000 live births",B-2,false
+2015,infant_mortality_rate,"Infant mortality rate","Texas",5.6,"deaths per 1,000 live births",B-2,false
+2016,infant_mortality_rate,"Infant mortality rate","Texas",5.7,"deaths per 1,000 live births",B-2,false
+2017,infant_mortality_rate,"Infant mortality rate","Texas",5.8,"deaths per 1,000 live births",B-2,false
+2018,infant_mortality_rate,"Infant mortality rate","Texas",5.5,"deaths per 1,000 live births",B-2,false
+2019,infant_mortality_rate,"Infant mortality rate","Texas",5.5,"deaths per 1,000 live births",B-2,false
+2020,infant_mortality_rate,"Infant mortality rate","Texas",5.4,"deaths per 1,000 live births",B-2,false
+2021,infant_mortality_rate,"Infant mortality rate","Texas",5.2,"deaths per 1,000 live births",B-2,true
+2012,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.3,"percent of live births",B-3,false
+2013,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.3,"percent of live births",B-3,false
+2014,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.2,"percent of live births",B-3,false
+2015,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.1,"percent of live births",B-3,false
+2016,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.2,"percent of live births",B-3,false
+2017,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7.1,"percent of live births",B-3,false
+2018,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7,"percent of live births",B-3,false
+2019,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7,"percent of live births",B-3,false
+2020,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",6.8,"percent of live births",B-3,false
+2021,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic White",7,"percent of live births",B-3,true
+2012,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.9,"percent of live births",B-3,false
+2013,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.2,"percent of live births",B-3,false
+2014,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.4,"percent of live births",B-3,false
+2015,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.3,"percent of live births",B-3,false
+2016,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.5,"percent of live births",B-3,false
+2017,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.9,"percent of live births",B-3,false
+2018,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",14.1,"percent of live births",B-3,false
+2019,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",14.2,"percent of live births",B-3,false
+2020,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",13.6,"percent of live births",B-3,false
+2021,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Black",14.3,"percent of live births",B-3,true
+2012,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.5,"percent of live births",B-3,false
+2013,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.7,"percent of live births",B-3,false
+2014,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.5,"percent of live births",B-3,false
+2015,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.7,"percent of live births",B-3,false
+2016,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.9,"percent of live births",B-3,false
+2017,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.9,"percent of live births",B-3,false
+2018,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.9,"percent of live births",B-3,false
+2019,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.9,"percent of live births",B-3,false
+2020,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",7.7,"percent of live births",B-3,false
+2021,low_birth_weight_pct,"Low birth weight (<2,500 g)","Hispanic",8.3,"percent of live births",B-3,true
+2012,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.1,"percent of live births",B-3,false
+2013,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.7,"percent of live births",B-3,false
+2014,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.1,"percent of live births",B-3,false
+2015,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.1,"percent of live births",B-3,false
+2016,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9,"percent of live births",B-3,false
+2017,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",8.9,"percent of live births",B-3,false
+2018,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.1,"percent of live births",B-3,false
+2019,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",8.9,"percent of live births",B-3,false
+2020,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9,"percent of live births",B-3,false
+2021,low_birth_weight_pct,"Low birth weight (<2,500 g)","Non-Hispanic Other",9.5,"percent of live births",B-3,true
+2012,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.3,"percent of live births",B-3,false
+2013,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.3,"percent of live births",B-3,false
+2014,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.2,"percent of live births",B-3,false
+2015,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.3,"percent of live births",B-3,false
+2016,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.4,"percent of live births",B-3,false
+2017,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.4,"percent of live births",B-3,false
+2018,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.5,"percent of live births",B-3,false
+2019,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.4,"percent of live births",B-3,false
+2020,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.3,"percent of live births",B-3,false
+2021,low_birth_weight_pct,"Low birth weight (<2,500 g)","Texas",8.7,"percent of live births",B-3,true
+2012,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",75.2,"percent of live births",B-6,false
+2013,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",75,"percent of live births",B-6,false
+2014,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",74.2,"percent of live births",B-6,false
+2015,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",75.2,"percent of live births",B-6,false
+2016,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",74.6,"percent of live births",B-6,false
+2017,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",75.7,"percent of live births",B-6,false
+2018,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",76.2,"percent of live births",B-6,false
+2019,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",76.4,"percent of live births",B-6,false
+2020,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",76.8,"percent of live births",B-6,false
+2021,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic White",77.4,"percent of live births",B-6,true
+2012,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",55.6,"percent of live births",B-6,false
+2013,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",56.1,"percent of live births",B-6,false
+2014,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",56,"percent of live births",B-6,false
+2015,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",56.6,"percent of live births",B-6,false
+2016,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",54.9,"percent of live births",B-6,false
+2017,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",56.3,"percent of live births",B-6,false
+2018,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",57.7,"percent of live births",B-6,false
+2019,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",57.3,"percent of live births",B-6,false
+2020,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",58.2,"percent of live births",B-6,false
+2021,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Black",60.1,"percent of live births",B-6,true
+2012,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",61.6,"percent of live births",B-6,false
+2013,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",61.5,"percent of live births",B-6,false
+2014,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",60.2,"percent of live births",B-6,false
+2015,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",61.1,"percent of live births",B-6,false
+2016,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",60.7,"percent of live births",B-6,false
+2017,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",62.5,"percent of live births",B-6,false
+2018,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",64,"percent of live births",B-6,false
+2019,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",62.7,"percent of live births",B-6,false
+2020,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",63.2,"percent of live births",B-6,false
+2021,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Hispanic",64.1,"percent of live births",B-6,true
+2012,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",68.7,"percent of live births",B-6,false
+2013,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",67.9,"percent of live births",B-6,false
+2014,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",67.2,"percent of live births",B-6,false
+2015,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",67,"percent of live births",B-6,false
+2016,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",66.2,"percent of live births",B-6,false
+2017,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",65.9,"percent of live births",B-6,false
+2018,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",67.5,"percent of live births",B-6,false
+2019,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",69.8,"percent of live births",B-6,false
+2020,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",71.5,"percent of live births",B-6,false
+2021,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Non-Hispanic Other",72.5,"percent of live births",B-6,true
+2012,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",66.2,"percent of live births",B-6,false
+2013,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",66.1,"percent of live births",B-6,false
+2014,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",65.2,"percent of live births",B-6,false
+2015,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",65.9,"percent of live births",B-6,false
+2016,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",65.1,"percent of live births",B-6,false
+2017,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",66.4,"percent of live births",B-6,false
+2018,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",67.5,"percent of live births",B-6,false
+2019,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",67.1,"percent of live births",B-6,false
+2020,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",67.7,"percent of live births",B-6,false
+2021,first_trimester_prenatal_care_pct,"First-trimester prenatal care","Texas",68.6,"percent of live births",B-6,true
+2012,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",9.2,"percent of live births",B-7,false
+2013,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",9.1,"percent of live births",B-7,false
+2014,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",8.1,"percent of live births",B-7,false
+2015,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",7.6,"percent of live births",B-7,false
+2016,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",6.9,"percent of live births",B-7,false
+2017,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",6.3,"percent of live births",B-7,false
+2018,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",5.7,"percent of live births",B-7,false
+2019,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",5.2,"percent of live births",B-7,false
+2020,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",4.5,"percent of live births",B-7,false
+2021,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic White",3.5,"percent of live births",B-7,true
+2012,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",4.7,"percent of live births",B-7,false
+2013,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",4.4,"percent of live births",B-7,false
+2014,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",4.1,"percent of live births",B-7,false
+2015,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",3.6,"percent of live births",B-7,false
+2016,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",3.4,"percent of live births",B-7,false
+2017,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",3.1,"percent of live births",B-7,false
+2018,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",2.6,"percent of live births",B-7,false
+2019,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",2.4,"percent of live births",B-7,false
+2020,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",2.3,"percent of live births",B-7,false
+2021,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Black",1.7,"percent of live births",B-7,true
+2012,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",1.2,"percent of live births",B-7,false
+2013,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",1.2,"percent of live births",B-7,false
+2014,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",1.1,"percent of live births",B-7,false
+2015,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",1,"percent of live births",B-7,false
+2016,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",1,"percent of live births",B-7,false
+2017,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",0.9,"percent of live births",B-7,false
+2018,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",0.9,"percent of live births",B-7,false
+2019,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",0.8,"percent of live births",B-7,false
+2020,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",0.7,"percent of live births",B-7,false
+2021,maternal_smoking_pct,"Maternal smoking during pregnancy","Hispanic",0.6,"percent of live births",B-7,true
+2012,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",2.1,"percent of live births",B-7,false
+2013,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",2,"percent of live births",B-7,false
+2014,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1.9,"percent of live births",B-7,false
+2015,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1.6,"percent of live births",B-7,false
+2016,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1.3,"percent of live births",B-7,false
+2017,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1.3,"percent of live births",B-7,false
+2018,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1.2,"percent of live births",B-7,false
+2019,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1,"percent of live births",B-7,false
+2020,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",1,"percent of live births",B-7,false
+2021,maternal_smoking_pct,"Maternal smoking during pregnancy","Non-Hispanic Other",0.8,"percent of live births",B-7,true
+2012,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",4.4,"percent of live births",B-7,false
+2013,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",4.3,"percent of live births",B-7,false
+2014,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",3.9,"percent of live births",B-7,false
+2015,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",3.6,"percent of live births",B-7,false
+2016,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",3.3,"percent of live births",B-7,false
+2017,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",3,"percent of live births",B-7,false
+2018,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",2.7,"percent of live births",B-7,false
+2019,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",2.4,"percent of live births",B-7,false
+2020,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",2.1,"percent of live births",B-7,false
+2021,maternal_smoking_pct,"Maternal smoking during pregnancy","Texas",1.7,"percent of live births",B-7,true
+2012,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",6.9,"percent of live births",B-9,false
+2013,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",7,"percent of live births",B-9,false
+2014,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",7.7,"percent of live births",B-9,false
+2015,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",8.4,"percent of live births",B-9,false
+2016,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",8.3,"percent of live births",B-9,false
+2017,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",8.6,"percent of live births",B-9,false
+2018,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",9.4,"percent of live births",B-9,false
+2019,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",9.7,"percent of live births",B-9,false
+2020,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",10.4,"percent of live births",B-9,false
+2021,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic White",10.9,"percent of live births",B-9,true
+2012,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",8.9,"percent of live births",B-9,false
+2013,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",8.9,"percent of live births",B-9,false
+2014,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",9.3,"percent of live births",B-9,false
+2015,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",10,"percent of live births",B-9,false
+2016,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",9.9,"percent of live births",B-9,false
+2017,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",10.6,"percent of live births",B-9,false
+2018,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",11.7,"percent of live births",B-9,false
+2019,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",11.4,"percent of live births",B-9,false
+2020,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",12.3,"percent of live births",B-9,false
+2021,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Black",12.7,"percent of live births",B-9,true
+2012,maternal_hypertension_pct,"Maternal hypertension","Hispanic",5.6,"percent of live births",B-9,false
+2013,maternal_hypertension_pct,"Maternal hypertension","Hispanic",5.7,"percent of live births",B-9,false
+2014,maternal_hypertension_pct,"Maternal hypertension","Hispanic",6.1,"percent of live births",B-9,false
+2015,maternal_hypertension_pct,"Maternal hypertension","Hispanic",6.3,"percent of live births",B-9,false
+2016,maternal_hypertension_pct,"Maternal hypertension","Hispanic",6.6,"percent of live births",B-9,false
+2017,maternal_hypertension_pct,"Maternal hypertension","Hispanic",7.5,"percent of live births",B-9,false
+2018,maternal_hypertension_pct,"Maternal hypertension","Hispanic",8.1,"percent of live births",B-9,false
+2019,maternal_hypertension_pct,"Maternal hypertension","Hispanic",8.2,"percent of live births",B-9,false
+2020,maternal_hypertension_pct,"Maternal hypertension","Hispanic",8.5,"percent of live births",B-9,false
+2021,maternal_hypertension_pct,"Maternal hypertension","Hispanic",9.1,"percent of live births",B-9,true
+2012,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",4.4,"percent of live births",B-9,false
+2013,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",4.6,"percent of live births",B-9,false
+2014,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",4.8,"percent of live births",B-9,false
+2015,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",5.1,"percent of live births",B-9,false
+2016,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",5.4,"percent of live births",B-9,false
+2017,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",5.5,"percent of live births",B-9,false
+2018,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",6,"percent of live births",B-9,false
+2019,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",5.5,"percent of live births",B-9,false
+2020,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",6.4,"percent of live births",B-9,false
+2021,maternal_hypertension_pct,"Maternal hypertension","Non-Hispanic Other",6.7,"percent of live births",B-9,true
+2012,maternal_hypertension_pct,"Maternal hypertension","Texas",6.4,"percent of live births",B-9,false
+2013,maternal_hypertension_pct,"Maternal hypertension","Texas",6.4,"percent of live births",B-9,false
+2014,maternal_hypertension_pct,"Maternal hypertension","Texas",6.9,"percent of live births",B-9,false
+2015,maternal_hypertension_pct,"Maternal hypertension","Texas",7.3,"percent of live births",B-9,false
+2016,maternal_hypertension_pct,"Maternal hypertension","Texas",7.5,"percent of live births",B-9,false
+2017,maternal_hypertension_pct,"Maternal hypertension","Texas",8.1,"percent of live births",B-9,false
+2018,maternal_hypertension_pct,"Maternal hypertension","Texas",8.8,"percent of live births",B-9,false
+2019,maternal_hypertension_pct,"Maternal hypertension","Texas",8.9,"percent of live births",B-9,false
+2020,maternal_hypertension_pct,"Maternal hypertension","Texas",9.4,"percent of live births",B-9,false
+2021,maternal_hypertension_pct,"Maternal hypertension","Texas",9.9,"percent of live births",B-9,true
+2012,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",3.9,"percent of live births",B-10,false
+2013,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",3.8,"percent of live births",B-10,false
+2014,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",4.3,"percent of live births",B-10,false
+2015,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",4.4,"percent of live births",B-10,false
+2016,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",4.4,"percent of live births",B-10,false
+2017,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",4.7,"percent of live births",B-10,false
+2018,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",4.8,"percent of live births",B-10,false
+2019,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",5,"percent of live births",B-10,false
+2020,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",6,"percent of live births",B-10,false
+2021,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic White",6.1,"percent of live births",B-10,true
+2012,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.2,"percent of live births",B-10,false
+2013,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4,"percent of live births",B-10,false
+2014,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.6,"percent of live births",B-10,false
+2015,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.6,"percent of live births",B-10,false
+2016,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.5,"percent of live births",B-10,false
+2017,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.7,"percent of live births",B-10,false
+2018,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.7,"percent of live births",B-10,false
+2019,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",4.7,"percent of live births",B-10,false
+2020,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",5.5,"percent of live births",B-10,false
+2021,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Black",5.6,"percent of live births",B-10,true
+2012,maternal_diabetes_pct,"Maternal diabetes","Hispanic",5.8,"percent of live births",B-10,false
+2013,maternal_diabetes_pct,"Maternal diabetes","Hispanic",5.7,"percent of live births",B-10,false
+2014,maternal_diabetes_pct,"Maternal diabetes","Hispanic",6.3,"percent of live births",B-10,false
+2015,maternal_diabetes_pct,"Maternal diabetes","Hispanic",6.1,"percent of live births",B-10,false
+2016,maternal_diabetes_pct,"Maternal diabetes","Hispanic",6.5,"percent of live births",B-10,false
+2017,maternal_diabetes_pct,"Maternal diabetes","Hispanic",7,"percent of live births",B-10,false
+2018,maternal_diabetes_pct,"Maternal diabetes","Hispanic",7.1,"percent of live births",B-10,false
+2019,maternal_diabetes_pct,"Maternal diabetes","Hispanic",7.3,"percent of live births",B-10,false
+2020,maternal_diabetes_pct,"Maternal diabetes","Hispanic",8.2,"percent of live births",B-10,false
+2021,maternal_diabetes_pct,"Maternal diabetes","Hispanic",8.6,"percent of live births",B-10,true
+2012,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",7.3,"percent of live births",B-10,false
+2013,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",7.2,"percent of live births",B-10,false
+2014,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",8.2,"percent of live births",B-10,false
+2015,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",8.2,"percent of live births",B-10,false
+2016,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",8.8,"percent of live births",B-10,false
+2017,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",8.5,"percent of live births",B-10,false
+2018,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",8.3,"percent of live births",B-10,false
+2019,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",9.2,"percent of live births",B-10,false
+2020,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",10.5,"percent of live births",B-10,false
+2021,maternal_diabetes_pct,"Maternal diabetes","Non-Hispanic Other",10.9,"percent of live births",B-10,true
+2012,maternal_diabetes_pct,"Maternal diabetes","Texas",5,"percent of live births",B-10,false
+2013,maternal_diabetes_pct,"Maternal diabetes","Texas",4.9,"percent of live births",B-10,false
+2014,maternal_diabetes_pct,"Maternal diabetes","Texas",5.5,"percent of live births",B-10,false
+2015,maternal_diabetes_pct,"Maternal diabetes","Texas",5.5,"percent of live births",B-10,false
+2016,maternal_diabetes_pct,"Maternal diabetes","Texas",5.7,"percent of live births",B-10,false
+2017,maternal_diabetes_pct,"Maternal diabetes","Texas",6.1,"percent of live births",B-10,false
+2018,maternal_diabetes_pct,"Maternal diabetes","Texas",6.2,"percent of live births",B-10,false
+2019,maternal_diabetes_pct,"Maternal diabetes","Texas",6.4,"percent of live births",B-10,false
+2020,maternal_diabetes_pct,"Maternal diabetes","Texas",7.4,"percent of live births",B-10,false
+2021,maternal_diabetes_pct,"Maternal diabetes","Texas",7.6,"percent of live births",B-10,true
