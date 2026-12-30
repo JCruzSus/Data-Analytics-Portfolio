@@ -12,9 +12,9 @@ This project analyzes Texas Medicaid fee-for-service (FFS) payment rates against
 - The source describes the comparison in connection with 42 CFR 447.203(b)(2)-(b)(5).
 
 ## Core calculations
-- **Medicaid-to-Medicare ratio** = Texas Medicaid FFS fee / Medicare fee × 100.
+- **Medicaid-to-Medicare ratio** = Texas Medicaid FFS fee / Medicare fee (decimal; 1.00 is the Medicare benchmark).
 - **Fee difference** = Texas Medicaid FFS fee − Medicare fee.
-- A ratio below 100% means the Medicaid fee is lower than the Medicare comparison fee for that rate record.
+- A ratio below 1.00 means the Medicaid fee is lower than the Medicare comparison fee for that rate record.
 
 ## Project files
 - `data/texas_medicaid_medicare_rates_cleaned.csv` — cleaned source table.
@@ -24,7 +24,7 @@ This project analyzes Texas Medicaid fee-for-service (FFS) payment rates against
 - `docs/analysis_brief.md` — methodology, findings context, and limitations.
 
 ## Data quality
-The cleaned dataset retains 109 rate records and 68 distinct procedure codes. Missing values are retained rather than imputed. Some records lack a Medicaid fee, published comparison ratio, or utilization counts; these should be reviewed against source definitions before operational use.
+The cleaned dataset retains 109 rate records and 68 distinct procedure codes. Missing values are retained rather than imputed. 23 records lack a Medicaid fee and 32 records lack paid FFS claims; some records also lack a published comparison ratio or beneficiary counts; these should be reviewed against source definitions before operational use.
 
 ## Limitations and responsible use
 This is public aggregate rate and utilization data, not individual claims transactions or patient-level data. A procedure code may appear in multiple rows because of modifiers, age bands, or other rate segments. Medicaid and Medicare rate effective dates differ. This independent portfolio analysis is not HHSC internal work or an official reimbursement determination.
