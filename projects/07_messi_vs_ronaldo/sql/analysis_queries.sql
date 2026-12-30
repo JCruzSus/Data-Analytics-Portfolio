@@ -1,0 +1,19 @@
+-- Messi vs. Ronaldo: analysis query starter
+-- The schema and data will be added after source coverage is verified.
+-- Planned analyses:
+-- 1. Career totals by player and competition scope
+-- 2. Per-90 rates from totals and minutes (not averages of rounded rates)
+-- 3. Season-by-season comparisons
+-- 4. Peak-season ranking using the documented index
+-- 5. Data completeness and coverage checks
+
+-- Example once player_season_stats is created:
+-- SELECT
+--   player,
+--   SUM(goals) AS goals,
+--   SUM(assists) AS assists,
+--   SUM(minutes) AS minutes,
+--   SUM(goals) * 90.0 / NULLIF(SUM(minutes), 0) AS goals_per_90
+-- FROM player_season_stats
+-- WHERE competition_scope = 'domestic_league'
+-- GROUP BY player;
