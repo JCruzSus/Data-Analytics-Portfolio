@@ -10,15 +10,15 @@ This project analyzes Texas Medicaid fee-for-service payment rates relative to M
 - The source describes the comparison in connection with 42 CFR 447.203(b)(2)-(b)(5).
 
 ## Method
-Medicaid-to-Medicare ratio = Texas Medicaid FFS fee / Medicare fee × 100. Fee difference = Texas Medicaid FFS fee − Medicare fee. A ratio below 100% indicates that the Medicaid fee is lower than the Medicare comparison fee for that rate record.
+Medicaid-to-Medicare ratio = Texas Medicaid FFS fee / Medicare fee (decimal; 1.00 is the Medicare benchmark). Fee difference = Texas Medicaid FFS fee − Medicare fee. A ratio below 1.00 indicates that the Medicaid fee is lower than the Medicare comparison fee for that rate record.
 
 ## Data quality
 - 109 payment records retained after removing explanatory/non-data rows and stripping source footnote markers from procedure codes.
 - 68 distinct procedure codes.
 - 23 records have no Texas Medicaid FFS fee and therefore no calculable fee ratio.
-- 29 records have no paid FFS claims count and 29 have no beneficiary count.
+- 32 records have no paid FFS claims count. Missing beneficiary counts are also retained where present.
 - Missing values are preserved; no imputation is performed.
-- For rows with both fee values, calculated ratios are compared with the published ratio in the source workbook.
+- For rows with both fee values, calculated ratios are compared with the published ratio in the source workbook. The cleaned dataset retains the source ratio as a decimal; the dashboard reference line is 1.00.
 
 ## Limitations
 1. This is public aggregate payment-rate comparison data, not individual-level claims transactions.
