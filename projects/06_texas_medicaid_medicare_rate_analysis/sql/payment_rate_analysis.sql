@@ -1,19 +1,21 @@
 -- Load data/texas_medicaid_medicare_rates_cleaned.csv into payment_rates.
+-- Ratio is expressed as a decimal; 1.00 is the Medicare benchmark.
+
 -- 1. Compare Medicaid and Medicare payment rates.
 SELECT Procedure_Code, Modifier, Texas_Medicaid_Provider_Type,
        Texas_Medicaid_FFS_Fee, Medicare_Fee,
-       ROUND(100.0 * Texas_Medicaid_FFS_Fee / NULLIF(Medicare_Fee, 0), 2) AS Medicaid_Pct_of_Medicare,
+       ROUND(Texas_Medicaid_FFS_Fee / NULLIF(Medicare_Fee, 0), 4) AS Medicaid_to_Medicare_Ratio,
        ROUND(Texas_Medicaid_FFS_Fee - Medicare_Fee, 2) AS Fee_Difference
 FROM payment_rates
 WHERE Texas_Medicaid_FFS_Fee IS NOT NULL AND Medicare_Fee IS NOT NULL
-ORDER BY Medicaid_Pct_of_Medicare;
+ORDER BY Medicaid_to_Medicare_Ratio;
 
 -- 2. Identify Medicaid fees below Medicare comparison fees.
 SELECT Procedure_Code, Modifier, Texas_Medicaid_FFS_Fee, Medicare_Fee,
-       ROUND(100.0 * Texas_Medicaid_FFS_Fee / NULLIF(Medicare_Fee, 0), 2) AS Medicaid_Pct_of_Medicare
+       ROUND(Texas_Medicaid_FFS_Fee / NULLIF(Medicare_Fee, 0), 4) AS Medicaid_to_Medicare_Ratio
 FROM payment_rates
 WHERE Texas_Medicaid_FFS_Fee < Medicare_Fee
-ORDER BY Medicaid_Pct_of_Medicare;
+ORDER BY Medicaid_to_Medicare_Ratio;
 
 -- 3. Summarize reported aggregate utilization by provider type.
 SELECT Texas_Medicaid_Provider_Type,
