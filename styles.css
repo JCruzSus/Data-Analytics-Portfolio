@@ -19,3 +19,15 @@
 .health-kpis b{font:600 1.55rem "Space Grotesk";color:#effbf7}
 .health-bars{height:90px;display:flex;align-items:end;gap:9px;border-bottom:1px solid rgba(255,255,255,.18);padding:0 4px}
 .health-bars i{display:block;flex:1;background:linear-gradient(180deg,#58d6b0,#2e8b82);border-radius:4px 4px 0 0;opacity:.9}
+
+/* Payment-rate project visual */
+.art-payment{background:radial-gradient(circle at 82% 14%,#51436f,#1c2940 72%);min-height:245px;display:grid;place-items:center}
+.payment-panel{width:100%;max-width:340px;background:rgba(10,18,32,.55);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:18px;box-shadow:0 15px 35px rgba(0,0,0,.18)}
+.payment-heading{font-size:.62rem;letter-spacing:.12em;color:#c1b5df}
+.payment-kpis{display:flex;justify-content:space-between;gap:10px;margin:18px 0}
+.payment-kpis div{display:flex;flex-direction:column}
+.payment-kpis small{font-size:.52rem;color:#aaa4c7;letter-spacing:.07em}
+.payment-kpis b{font:600 1.45rem "Space Grotesk";color:#f1edff}
+.payment-bars{height:82px;display:flex;align-items:end;gap:9px;border-bottom:1px solid rgba(255,255,255,.18);padding:0 4px}
+.payment-bars i{display:block;flex:1;background:linear-gradient(180deg,#b9a4ff,#7162b4);border-radius:4px 4px 0 0;opacity:.9}
+.project-card a:focus-visible,.nav a:focus-visible,.button:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
