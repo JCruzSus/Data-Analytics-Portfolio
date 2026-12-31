@@ -1,73 +1,86 @@
-# Messi vs. Ronaldo: The Data Behind the Debate
+# Messi vs. Ronaldo: All-Time Career Stats
 
-A balanced, reproducible comparison of Lionel Messi and Cristiano Ronaldo across career performance, season-by-season trends, and peak seasons.
+**Interactive Tableau dashboard:** [Open Messi vs. Ronaldo: All Time Stats](https://public.tableau.com/views/MessivsRonaldoAllTimeStats/MessivsRonaldoAllTimeStats?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-## Research question
+## Project overview
 
-How do Messi and Ronaldo compare when scoring, playmaking, playing time, efficiency, international performance, and achievements are evaluated together?
+This project compares Lionel Messi and Cristiano Ronaldo using senior career statistics, club-by-club performance, calendar-year goals, cumulative goals by age, and per-game scoring and goal contributions. It combines Python analysis, SQL queries, Tableau-ready CSV outputs, and an interactive Tableau Public dashboard.
 
-## Project status
+**Research question:** Does the answer to "who is better?" change depending on which performance metrics are emphasized?
 
-**Phase 1 — Project design and methodology.** No player-level dataset or findings have been published yet. Statistics will be collected, validated, and documented before conclusions are drawn.
+## Headline findings from the current project dataset
 
-## Planned analysis
+| Metric | Lionel Messi | Cristiano Ronaldo |
+|---|---:|---:|
+| Appearances | 1,187 | 1,352 |
+| Goals | 937 | 992 |
+| Assists | 428 | 263 |
+| Goals per appearance | 0.789 | 0.734 |
+| Goals + assists per appearance | 1.15 | 0.93 |
+| Penalty goals | 115 | 186 |
+| Champions League goals | 129 | 140 |
+| Team trophies | 47 | 38 |
+| Ballon d'Or awards | 8 | 5 |
 
-1. Career comparison using clearly defined and consistently covered competitions.
-2. Season-by-season comparison to show changes over time.
-3. Peak-season comparison using a pre-defined, balanced performance index.
-4. Separate international performance and achievement summaries.
+These figures reproduce the project's manually assembled source snapshot and calculations. They are not presented as independently audited official career totals. Assist definitions and trophy-counting rules can vary across providers.
 
-## Planned metrics
+## Key takeaways
 
-- Scoring: goals, non-penalty goals, goals per 90, minutes per goal.
-- Playmaking: assists and assists per 90, where source definitions are comparable.
-- Playing time: appearances, starts, minutes.
-- Efficiency: shot conversion and other shot metrics only where comparable coverage exists.
-- International: appearances, goals, assists, analyzed separately from club data.
-- Achievements: major trophies and individual awards, with source and counting rules documented.
+- Ronaldo leads the supplied career goal total (992 vs. 937).
+- Messi has the higher goals-per-appearance rate (0.789 vs. 0.734).
+- Messi has the higher assists-per-appearance rate (0.36 vs. 0.19 using the supplied totals).
+- Messi's total goal contributions per appearance are approximately 1.15, compared with Ronaldo's 0.93.
+- Ronaldo's highest goal-contribution rate by team in the supplied team split is Real Madrid (1.30 per appearance); Messi's is Inter Miami (1.31).
+- The age-based cumulative-goal chart compares scoring trajectories while accounting for the players' different birth years.
 
-## Methodology and fairness rules
+## Dashboard
 
-- Do not compare all-competition totals for one player against league-only totals for the other.
-- Keep club and international statistics in separate datasets and report them separately.
-- Use per-90 rates alongside totals to account for differences in playing time.
-- Retain missing values as missing; never convert unavailable statistics to zero.
-- Document each metric's definition, competition coverage, and source.
-- Do not combine incompatible assist definitions or incomplete historical coverage without clearly labeling the limitation.
-- Define peak seasons using the same scoring formula for both players before inspecting the winners.
-- Treat trophies and awards as contextual achievements, not direct measures of individual performance.
+The Tableau dashboard includes:
+- Goals + assists per game by team
+- Career goals and assists totals
+- Cumulative goals by age
+- Goals per game
 
-## Peak-season index (planned)
+[View the interactive Tableau dashboard](https://public.tableau.com/views/MessivsRonaldoAllTimeStats/MessivsRonaldoAllTimeStats?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-The initial index will use season-level, standardized measures:
-- 35% non-penalty goals per 90
-- 30% assists per 90
-- 20% goal contributions per 90
-- 15% availability (minutes played relative to a documented season maximum or full-season reference)
+## Tools and methods
 
-The index will only be calculated when the required components are available for both players under the same competition scope. We will test sensitivity to alternative weights and publish the formula. This is an analytical design choice, not an objective definition of player quality.
+- **Python:** pandas, NumPy, Matplotlib, Jupyter Notebook
+- **SQL:** SQLite, aggregation, window functions, ranking
+- **Tableau:** interactive dashboard and exported analysis tables
+- **Analysis:** career totals, per-game rates, club/country splits, calendar-year scoring, cumulative goals by age, and randomized metric-weight sensitivity analysis
 
-## Folder guide
+## Repository structure
 
-- `data/raw/`: source downloads kept unchanged, with source notes.
-- `data/processed/`: cleaned and standardized analysis files.
-- `notebooks/`: Python exploration, validation, and analysis.
-- `sql/`: schema and analytical queries.
-- `dashboard/`: Tableau assets and dashboard documentation.
-- `outputs/`: exported summary tables and charts.
+- `notebooks/messi_vs_ronaldo.ipynb` — analysis notebook
+- `sql/queries.sql` — SQL queries used to create summary tables
+- `data/processed/splits.csv` — player/team/country split data
+- `data/processed/career_totals.csv` — career summary
+- `data/processed/yearly_goals.csv` — calendar-year goal counts
+- `data/processed/goals_by_age.csv` — age and cumulative-goal series
+- `data/processed/best_teams.csv` — ranked team goal-contribution rates
+- `data/processed/other.csv` — additional comparison metrics
 
-## Sources to evaluate
+## Data source and limitations
 
-- [FBref Stathead player comparison](https://fbref.com/en/stathead/player_comparison.cgi): useful for standardized domestic-league comparisons, including playing time, goals, assists, and per-90 rates. Its displayed coverage is not a complete record of every senior appearance; see its coverage note.
-- [StatsBomb Open Data](https://github.com/statsbomb/open-data): event-level data for selected competitions and matches. Coverage is selective, not a complete historical dataset for either player.
-- Official competition and national-team sources: to verify competition participation, international records, trophies, and awards.
+The notebook identifies [messivsronaldo.lol](https://messivsronaldo.lol/) as the fan-maintained tracker used for the manually entered senior-match data, with Champions League goal figures also cross-referenced to [messixronaldo.com](https://messixronaldo.com/). The data snapshot is labeled 30 December 2026 in the submitted project materials.
 
-Source availability, licensing, attribution requirements, and collection method will be checked before files are added. Do not scrape sites in ways that violate their terms.
+Important limitations:
+- This is a fan-maintained source, not an official league, club, FIFA, or UEFA database.
+- Assists are especially definition-sensitive and differ across providers.
+- The supplied data does not adjust for minutes played, opponent strength, league strength, tactical role, or team quality.
+- Team trophies and awards depend on counting rules and team context.
+- The random-weighting exercise is illustrative; the metrics overlap and the result depends on the metric set and weighting distribution.
+- Both players' careers and source totals can change. The snapshot date should be retained when presenting results.
 
-## Limitations
+The project is best understood as an exploratory comparison of a documented source snapshot—not a definitive proof of who is the better player.
 
-The players competed in different leagues, teams, tactical systems, positions, and eras. Data availability and metric definitions vary across competitions and seasons. This project can compare documented statistical records; it cannot objectively prove who is the universally "better" footballer.
+## Reproduce
 
-## Reproducibility
+Install dependencies:
 
-The project will include source citations, data dictionaries, cleaning steps, validation checks, SQL queries, and notebook outputs. Raw source files will not be silently overwritten by processed data.
+```bash
+pip install pandas numpy matplotlib jupyter
+```
+
+Open `notebooks/messi_vs_ronaldo.ipynb` and run the cells. The SQL outputs can be regenerated using `sql/queries.sql` and the source CSV files.
