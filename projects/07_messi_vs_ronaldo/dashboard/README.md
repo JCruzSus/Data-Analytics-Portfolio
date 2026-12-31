@@ -1,10 +1,13 @@
-# Dashboard
+# Tableau Dashboard
 
-Planned Tableau dashboard pages:
-1. Career overview — totals and per-90 rates.
-2. Season explorer — compare seasons with filters.
-3. Peak seasons — transparent index and component breakdown.
-4. International comparison — separate national-team scope.
-5. Data coverage — source completeness and missingness.
+**Published dashboard:** [Messi vs. Ronaldo: All Time Stats](https://public.tableau.com/views/MessivsRonaldoAllTimeStats/MessivsRonaldoAllTimeStats?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-No dashboard or findings are published until the underlying data has been validated.
+The dashboard presents four views:
+1. Goals + assists per game by team
+2. Career totals for goals and assists
+3. Cumulative goals by age
+4. Goals per game
+
+The Tableau workbook is hosted on Tableau Public. The dashboard is embedded in the portfolio case-study page.
+
+**Interpretation note:** the figures reflect the submitted fan-tracker data snapshot and should be read with the source and methodology limitations in the project README.
